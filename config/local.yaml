@@ -1,0 +1,5 @@
+env: "dev"
+
+storage_path: "/Users/apple/Downloads/Student-api/storage/storage.db"
+http_server:
+  address: "localhost:8083"
